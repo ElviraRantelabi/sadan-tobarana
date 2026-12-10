@@ -28,7 +28,7 @@
     "src": "_instrument-sans-600-normal-B9e8oLYv.woff"
   },
   "resources/css/app.css": {
-    "file": "assets/app-C7UDWk7Y.css",
+    "file": "assets/app-DbY4oqO8.css",
     "name": "app",
     "names": [
       "app.css"
@@ -36,10 +36,40 @@
     "src": "resources/css/app.css",
     "isEntry": true
   },
-  "resources/js/app.js": {
-    "file": "assets/app-BvRk9kiK.js",
-    "name": "app",
-    "src": "resources/js/app.js",
+  "resources/css/tourism/a1.css": {
+    "file": "assets/a1-CjuLJAbM.css",
+    "name": "a1",
+    "names": [
+      "a1.css"
+    ],
+    "src": "resources/css/tourism/a1.css",
+    "isEntry": true
+  },
+  "resources/css/tourism/a2.css": {
+    "file": "assets/a2-BCharqjW.css",
+    "name": "a2",
+    "names": [
+      "a2.css"
+    ],
+    "src": "resources/css/tourism/a2.css",
+    "isEntry": true
+  },
+  "resources/css/tourism/b1.css": {
+    "file": "assets/b1-Cp0wCEoN.css",
+    "name": "b1",
+    "names": [
+      "b1.css"
+    ],
+    "src": "resources/css/tourism/b1.css",
+    "isEntry": true
+  },
+  "resources/css/tourism/b2.css": {
+    "file": "assets/b2-BfMhxN6e.css",
+    "name": "b2",
+    "names": [
+      "b2.css"
+    ],
+    "src": "resources/css/tourism/b2.css",
     "isEntry": true
   }
 }

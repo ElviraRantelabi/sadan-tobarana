@@ -6,61 +6,72 @@ use App\Http\Controllers\ExperimentController;
 
 /*
 |--------------------------------------------------------------------------
-| Halaman Utama
+| HALAMAN UTAMA
 |--------------------------------------------------------------------------
 */
 
 Route::get('/', [ExperimentController::class, 'show'])
     ->name('home');
 
+
 /*
 |--------------------------------------------------------------------------
-| Instruksi Eksperimen
+| INSTRUKSI EKSPERIMEN
 |--------------------------------------------------------------------------
 */
 
 Route::get('/experiment/instructions', [ExperimentController::class, 'instructions'])
     ->name('experiment.instructions');
 
+
 /*
 |--------------------------------------------------------------------------
-| Masuk ke Treatment yang Sudah Dialokasikan
+| ALOKASI TREATMENT
 |--------------------------------------------------------------------------
 */
 
 Route::post('/experiment/assign', [ExperimentController::class, 'assign'])
     ->name('experiment.assign');
 
+
 /*
 |--------------------------------------------------------------------------
-| Status Kuota Treatment
+| STATUS KUOTA TREATMENT
 |--------------------------------------------------------------------------
 */
 
 Route::get('/experiment/allocation-status', [ExperimentController::class, 'allocationStatus'])
     ->name('experiment.allocation-status');
 
+
 /*
 |--------------------------------------------------------------------------
-| Preview Treatment untuk Development
+| PREVIEW TREATMENT UNTUK DEVELOPMENT
 |--------------------------------------------------------------------------
 */
 
-Route::get('/preview/{treatment}', function ($treatment) {
+Route::get('/experiment/preview/{treatment}', function ($treatment) {
 
+    // Preview hanya dapat diakses pada environment local
     abort_unless(app()->environment('local'), 404);
 
+    // Normalisasi nama treatment
     $treatment = strtoupper($treatment);
 
+    // Validasi treatment
     abort_unless(
         in_array($treatment, ['A1', 'A2', 'B1', 'B2'], true),
         404
     );
 
+    // Menentukan file Blade
     $view = 'treatment.' . $treatment;
 
+    // Memastikan file Blade tersedia
     abort_unless(View::exists($view), 404);
 
+    // Menampilkan halaman treatment
     return view($view);
 
 })->name('treatment.preview');
+

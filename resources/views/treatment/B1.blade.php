@@ -11,8 +11,7 @@
 
 @section('content')
 <div class="ui-high b1-page">
-
-    {{-- NAVBAR --}}
+    
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom a1-navbar">
         <div class="container">
             <a class="navbar-brand a1-navbar-brand" href="#home" aria-label="Sa'dan To'barana - Beranda">
@@ -53,7 +52,6 @@
         </div>
     </nav>
 
-    {{-- HERO --}}
     <section class="hero" id="home"
         style="
             background-image:
@@ -74,7 +72,7 @@
         <div class="container hero-content">
             <span class="hero-badge">
                 <span class="status-dot"></span>
-                Explore the Beauty of Toraja
+                Jelajahi Keindahan Toraja
             </span>
 
             <h1>
@@ -89,12 +87,11 @@
         </div>
 
         <a href="#tentang" class="hero-scroll">
-            <span>Scroll to explore</span>
+            <span>Gulir untuk menjelajahi</span>
             <span class="scroll-line"></span>
         </a>
     </section>
 
-    {{-- ABOUT --}}
     <section class="home-about-section section-padding" id="tentang">
         <div class="container">
             <div class="about-grid">
@@ -108,8 +105,8 @@
                     <div class="about-image-label">
                         <span class="label-icon">✦</span>
                         <span>
-                            <strong>Discover Sa'dan</strong>
-                            <small>Nature, Culture & Heritage</small>
+                            <strong>Jelajahi Sa'dan</strong>
+                            <small>Alam, Budaya & Warisan</small>
                         </span>
                     </div>
                 </div>
@@ -136,16 +133,15 @@
         </div>
     </section>
 
-    {{-- DESTINATIONS --}}
     <section class="destination-section section-padding" id="destinasi">
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <span class="section-eyebrow">Explore the Destination</span>
+                    <span class="section-eyebrow">Jelajahi Destinasi</span>
                     <h2>Jelajahi Destinasi</h2>
                     <p>Kenali daya tarik wisata di kawasan Sa'dan To'barana.</p>
                 </div>
-                <span class="section-number">01 / DESTINATION</span>
+                <span class="section-number">01 / DESTINASI</span>
             </div>
 
             <div class="destination-grid">
@@ -212,12 +208,11 @@
         </div>
     </section>
 
-    {{-- CULTURE --}}
     <section class="culture-section section-padding" id="budaya">
         <div class="container">
             <div class="culture-grid">
                 <div class="culture-content">
-                    <span class="section-eyebrow">Culture & Heritage</span>
+                    <span class="section-eyebrow">Budaya & Warisan</span>
                     <h2>Warisan Budaya yang Penuh Makna</h2>
 
                     <p>
@@ -259,24 +254,23 @@
                         loading="lazy"
                     >
                     <div class="culture-image-caption">
-                        <span>Culture is our identity</span>
-                        <strong>Preserving Heritage, Inspiring Tomorrow</strong>
+                        <span>Budaya adalah identitas kita</span>
+                        <strong>Melestarikan Warisan, Menginspirasi Masa Depan</strong>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    {{-- WEAVING --}}
     <section class="weaving-section section-padding" id="tenun">
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <span class="section-eyebrow">Traditional Craftsmanship</span>
+                    <span class="section-eyebrow">Kerajinan Tradisional</span>
                     <h2>Keindahan Tenun To'barana</h2>
                     <p>Kenali proses, motif, dan nilai budaya tenun tradisional.</p>
                 </div>
-                <span class="section-number">02 / HERITAGE</span>
+                <span class="section-number">02 / WARISAN BUDAYA</span>
             </div>
 
             <div class="weaving-grid">
@@ -330,22 +324,21 @@
         </div>
     </section>
 
-    {{-- ACTIVITIES --}}
     <section class="activity-section section-padding" id="aktivitas">
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <span class="section-eyebrow">Things to Experience</span>
+                    <span class="section-eyebrow">Hal yang Dapat Dilakukan</span>
                     <h2>Aktivitas Wisata</h2>
                     <p>Temukan cara untuk mengenal destinasi dan budaya lokal.</p>
                 </div>
-                <span class="section-number">03 / EXPERIENCE</span>
+                <span class="section-number">03 / PENGALAMAN</span>
             </div>
 
             <div class="activity-grid">
                 <article class="activity-card">
                     <div class="activity-icon">⌖</div>
-                    <span class="activity-label">EXPLORE</span>
+                    <span class="activity-label">JELAJAHI</span>
                     <h3>Jelajah Destinasi</h3>
                     <p>Kenali lokasi dan karakteristik destinasi sebelum berkunjung.</p>
                     <a href="#destinasi" class="text-link">Lihat destinasi <span>→</span></a>
@@ -353,7 +346,7 @@
 
                 <article class="activity-card activity-card-featured">
                     <div class="activity-icon">◇</div>
-                    <span class="activity-label">DISCOVER</span>
+                    <span class="activity-label">KENALI</span>
                     <h3>Kenali Budaya</h3>
                     <p>Pelajari tradisi dan cerita yang membentuk identitas masyarakat.</p>
                     <a href="#budaya" class="text-link">Pelajari budaya <span>→</span></a>
@@ -361,7 +354,7 @@
 
                 <article class="activity-card">
                     <div class="activity-icon">▦</div>
-                    <span class="activity-label">APPRECIATE</span>
+                    <span class="activity-label">HARGAI</span>
                     <h3>Eksplorasi Tenun</h3>
                     <p>Kenali kain tradisional dan keterampilan para pengrajin.</p>
                     <a href="#tenun" class="text-link">Lihat tenun <span>→</span></a>
@@ -370,12 +363,11 @@
         </div>
     </section>
 
-    {{-- BASIC LOCATION ONLY --}}
     <section class="location-section section-padding" id="lokasi">
         <div class="container">
             <div class="location-card">
                 <div class="location-content">
-                    <span class="section-eyebrow">Find Your Way</span>
+                    <span class="section-eyebrow">Temukan Lokasi</span>
                     <h2>Lokasi Destinasi</h2>
                     <p>
                         Desa/Kelurahan Sa'dan Malimbong atau Sangkaropi', Kecamatan Sa'dan, Kabupaten Toraja Utara, Provinsi Sulawesi Selatan, 91853
@@ -406,11 +398,10 @@
         </div>
     </section>
 
-    {{-- CTA --}}
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <span class="cta-eyebrow">Your Journey Starts Here</span>
+                <span class="cta-eyebrow">Perjalanan Anda Dimulai di Sini</span>
                 <h2>Temukan Cerita di Setiap Perjalanan.</h2>
                 <p>
                     Mulai jelajahi alam, budaya, dan kekayaan tenun
@@ -423,7 +414,6 @@
         </div>
     </section>
 
-    {{-- FOOTER --}}
     <footer class="footer">
         <div class="container">
             <div class="footer-main">
@@ -455,7 +445,7 @@
 
             <div class="footer-bottom">
                 <span>© {{ date('Y') }} Sa'dan To'barana Smart Tourism.</span>
-                <span>Explore • Experience • Preserve</span>
+                <span>Jelajahi • Rasakan • Lestarikan</span>
             </div>
         </div>
     </footer>

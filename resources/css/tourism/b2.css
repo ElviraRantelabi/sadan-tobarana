@@ -1,10 +1,3 @@
-/* =========================================================
-   SA'DAN TO'BARANA SMART TOURISM — B2
-   Low Features + Low UI/UX
-   Fitur sama dengan B1, tampilan sengaja dibuat sederhana.
-   File: resources/css/tourism/b2.css
-   ========================================================= */
-
 .ui-low.b2-page {
     color: #222;
     background: #fff;
@@ -131,7 +124,7 @@
     color: #555;
     font-size: 12px;
     font-weight: 600;
-    letter-spacing: .3px;
+    letter-spacing: 0.3px;
     text-transform: uppercase;
 }
 
@@ -161,7 +154,7 @@
 .ui-low.b2-page .hero-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, .48);
+    background: rgba(0, 0, 0, 0.48);
 }
 
 .ui-low.b2-page .hero-content {

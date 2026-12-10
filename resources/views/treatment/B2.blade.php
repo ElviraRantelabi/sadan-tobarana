@@ -10,7 +10,6 @@
 @section('content')
 <div class="ui-low b2-page">
 
-    {{-- NAVBAR --}}
     <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom b2-navbar">
         <div class="container">
             <a class="navbar-brand b2-navbar-brand" href="#home" aria-label="Sa'dan To'barana - Beranda">
@@ -49,7 +48,6 @@
         </div>
     </nav>
 
-    {{-- HERO --}}
     <section class="hero" id="home">
         <div class="hero-overlay"></div>
 
@@ -76,7 +74,6 @@
         </a>
     </section>
 
-    {{-- ABOUT --}}
     <section class="home-about-section section-padding" id="tentang">
         <div class="container">
             <div class="about-grid">
@@ -116,7 +113,6 @@
         </div>
     </section>
 
-    {{-- DESTINATIONS --}}
     <section class="destination-section section-padding" id="destinasi">
         <div class="container">
             <div class="section-heading">
@@ -165,7 +161,6 @@
         </div>
     </section>
 
-    {{-- CULTURE --}}
     <section class="culture-section section-padding" id="budaya">
         <div class="container">
             <div class="culture-grid">
@@ -208,7 +203,6 @@
         </div>
     </section>
 
-    {{-- WEAVING --}}
     <section class="weaving-section section-padding" id="tenun">
         <div class="container">
             <div class="section-heading">
@@ -264,7 +258,6 @@
         </div>
     </section>
 
-    {{-- ACTIVITIES --}}
     <section class="activity-section section-padding" id="aktivitas">
         <div class="container">
             <div class="section-heading">
@@ -304,7 +297,6 @@
         </div>
     </section>
 
-    {{-- BASIC LOCATION ONLY --}}
     <section class="location-section section-padding" id="lokasi">
         <div class="container">
             <div class="location-card">
@@ -340,7 +332,6 @@
         </div>
     </section>
 
-    {{-- CTA --}}
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
@@ -357,7 +348,6 @@
         </div>
     </section>
 
-    {{-- FOOTER --}}
     <footer class="footer">
         <div class="container">
             <div class="footer-main">

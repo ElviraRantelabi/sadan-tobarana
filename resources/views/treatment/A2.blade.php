@@ -33,6 +33,8 @@
                     <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
                     <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
                     <li class="nav-item"><a class="nav-link" href="#aktivitas">Aktivitas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pengumuman">Pengumuman & Agenda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ulasan">Ulasan</a></li>
                     <li class="nav-item"><a class="nav-link" href="#reservasi">Reservasi</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
                     <li class="nav-item" style="background-color: #0a0a0a; border-radius: 5px;">
@@ -47,9 +49,6 @@
         </div>
     </nav>
 
-
-
-    {{-- HERO --}}
     <section class="hero" id="home">
         <div class="hero-overlay"></div>
 
@@ -100,7 +99,6 @@
         </a>
     </section>
 
-    {{-- QUICK NAVIGATION --}}
     <section class="quick-section">
         <div class="container">
             <div class="quick-grid">
@@ -143,7 +141,6 @@
         </div>
     </section>
 
-    {{-- ABOUT --}}
     <section class="home-about-section section-padding" id="tentang">
         <div class="container">
             <div class="about-grid">
@@ -187,7 +184,6 @@
         </div>
     </section>
 
-    {{-- DESTINATIONS --}}
     <section class="destination-section section-padding" id="destinasi">
         <div class="container">
             <div class="section-heading">
@@ -243,7 +239,6 @@
         </div>
     </section>
 
-    {{-- CULTURE --}}
     <section class="culture-section section-padding" id="budaya">
         <div class="container">
             <div class="culture-grid">
@@ -288,7 +283,6 @@
         </div>
     </section>
 
-    {{-- WEAVING --}}
     <section class="weaving-section section-padding" id="tenun">
         <div class="container">
             <div class="section-heading">
@@ -354,7 +348,6 @@
         </div>
     </section>
 
-    {{-- ACTIVITIES --}}
     <section class="activity-section section-padding" id="aktivitas">
         <div class="container">
             <div class="section-heading">
@@ -411,7 +404,6 @@
             </div>
 
             <div class="river-monitor-wrap">
-                {{-- LIVE RIVER CONDITION --}}
 <div class="river-live-card" id="kondisi-sungai">
     <div class="river-live-heading">
         <div>
@@ -459,7 +451,101 @@
         </div>
     </section>
 
-    {{-- BASIC LOCATION --}}
+    <section class="events-section section-padding" id="pengumuman">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">Informasi Wisata</span>
+                    <h2>Pengumuman & Agenda Mendatang</h2>
+                    <p>Temukan informasi dan agenda kegiatan yang dapat menjadi bagian dari kunjungan Anda ke Sa'dan To'barana.</p>
+                </div>
+                <span class="section-number">04 / AGENDA</span>
+            </div>
+
+            <div class="events-grid">
+                <article class="event-card">
+                    <div class="event-card-top">
+                        <strong>Agenda Mendatang</strong>
+                        <span class="event-status">Akan datang</span>
+                    </div>
+                    <h3>Kegiatan Budaya Lokal</h3>
+                    <p>Informasi mengenai kegiatan budaya dan tradisi masyarakat yang dapat disaksikan oleh pengunjung.</p>
+                    <p class="event-meta"><strong>Jadwal:</strong> Akan diumumkan oleh pengelola</p>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-card-top">
+                        <strong>Pengumuman</strong>
+                        <span class="event-status">Informasi</span>
+                    </div>
+                    <h3>Informasi Kunjungan Wisata</h3>
+                    <p>Perhatikan informasi kunjungan dan lakukan konfirmasi kepada pengelola sebelum merencanakan aktivitas wisata.</p>
+                    <p class="event-meta"><strong>Informasi:</strong> Hubungi pengelola</p>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-card-top">
+                        <strong>Agenda Mendatang</strong>
+                        <span class="event-status">Akan datang</span>
+                    </div>
+                    <h3>Pengenalan Tenun Tradisional</h3>
+                    <p>Agenda pengenalan proses pembuatan dan keterampilan tenun tradisional masyarakat Sa'dan To'barana.</p>
+                    <p class="event-meta"><strong>Jadwal:</strong> Akan diumumkan oleh pengelola</p>
+                </article>
+            </div>
+
+            <p class="section-note">Informasi agenda pada halaman ini merupakan contoh tampilan purwarupa. Jadwal dan pengumuman resmi perlu diperbarui oleh pengelola.</p>
+        </div>
+    </section>
+
+    <section class="reviews-section section-padding" id="ulasan">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">Pengalaman Pengunjung</span>
+                    <h2>Ulasan Pengunjung</h2>
+                    <p>Bagikan kesan dan pengalaman Anda setelah mengunjungi kawasan Sa'dan To'barana.</p>
+                </div>
+                <span class="section-number">05 / ULASAN</span>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="reviews-information">
+                    <h3>Suara dan Pengalaman Anda</h3>
+                    <p>Ulasan pengunjung dapat menjadi informasi bagi calon wisatawan sekaligus masukan bagi pengelola untuk meningkatkan layanan wisata.</p>
+                    <div class="review-empty">
+                        <strong>Belum ada ulasan yang ditampilkan.</strong>
+                        <p>Ulasan akan ditampilkan setelah fitur terhubung dengan sistem penyimpanan.</p>
+                    </div>
+                </div>
+
+                <div class="review-form-card">
+                    <h3>Tulis Ulasan</h3>
+                    <form class="visitor-review-form" onsubmit="event.preventDefault(); document.getElementById('reviewPrototypeNotice').hidden = false;">
+                        <label for="reviewName">Nama</label>
+                        <input id="reviewName" name="name" type="text" placeholder="Masukkan nama Anda" required>
+
+                        <label for="reviewRating">Penilaian</label>
+                        <select id="reviewRating" name="rating" required>
+                            <option value="">Pilih penilaian</option>
+                            <option value="5">5 - Sangat baik</option>
+                            <option value="4">4 - Baik</option>
+                            <option value="3">3 - Cukup</option>
+                            <option value="2">2 - Kurang</option>
+                            <option value="1">1 - Sangat kurang</option>
+                        </select>
+
+                        <label for="reviewMessage">Ulasan</label>
+                        <textarea id="reviewMessage" name="review" rows="4" placeholder="Tuliskan pengalaman kunjungan Anda" required></textarea>
+
+                        <button type="submit" class="btn btn-primary">Kirim Ulasan</button>
+                        <p class="review-prototype-notice" id="reviewPrototypeNotice" hidden>Terima kasih. Ini merupakan simulasi purwarupa; ulasan belum disimpan atau dikirim kepada pengelola.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="location-section section-padding" id="lokasi">
         <div class="container">
             <div class="location-card">
@@ -505,7 +591,6 @@
         </div>
     </section>
 
-{{-- RESERVASI --}}
 <section class="reservation-section section-padding" id="reservasi">
     <div class="container">
         <div class="section-heading">
@@ -554,7 +639,6 @@
     </div>
 </section>
 
-    {{-- CONTACT --}}
     <section class="contact-section section-padding" id="contact">
         <div class="container">
             <span class="section-eyebrow">Get in Touch</span>
@@ -586,8 +670,6 @@
         </div>
     </section>
 
-
-    {{-- CALL TO ACTION --}}
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
@@ -604,7 +686,6 @@
         </div>
     </section>
 
-    {{-- FOOTER --}}
     <footer class="footer">
         <div class="container">
             <div class="footer-main">
@@ -626,6 +707,8 @@
                     <a href="#budaya">Budaya & Sejarah</a>
                     <a href="#tenun">Tenun Tradisional</a>
                     <a href="#aktivitas">Aktivitas Wisata</a>
+                    <a href="#pengumuman">Pengumuman & Agenda</a>
+                    <a href="#ulasan">Ulasan Pengunjung</a>
                 </div>
 
                 <div class="footer-links">

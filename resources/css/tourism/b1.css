@@ -1,10 +1,4 @@
-/* =========================================================
-   SA'DAN TO'BARANA SMART TOURISM — B1
-   Low Features + High UI/UX (visual system adapted from A1)
-   File: resources/css/tourism/b1.css
-   ========================================================= */
-
-/* ---------- Theme & Reset ---------- */
+/* TEMA DAN PENGATURAN DASAR */
 .ui-high.b1-page {
     --b1-primary: #245b45;
     --b1-primary-dark: #173f31;
@@ -162,7 +156,7 @@
     letter-spacing: 0.14em;
 }
 
-/* ---------- Navbar ---------- */
+/* NAVIGASI */
 
 .ui-high.b1-page .navbar {
     position: relative;
@@ -209,8 +203,6 @@
     white-space: nowrap;
 }
 
-/* MOBILE NAVBAR */
-
 @media (max-width: 991.98px) {
     .ui-high.b1-page .navbar > .container {
         flex-wrap: wrap;
@@ -246,7 +238,7 @@
     }
 }
 
-/* ---------- Hero ---------- */
+/* BERANDA UTAMA */
 .ui-high.b1-page .hero {
     position: relative;
     display: flex;
@@ -391,7 +383,7 @@
     background: #e8c27f;
 }
 
-/* ---------- Quick Links ---------- */
+/* TAUTAN CEPAT */
 .ui-high.b1-page .quick-section {
     position: relative;
     z-index: 2;
@@ -466,7 +458,7 @@
     font-size: 1rem;
 }
 
-/* ---------- About ---------- */
+/* TENTANG */
 .ui-high.b1-page .home-about-section {
     background: #fff;
 }
@@ -567,7 +559,7 @@
     transform: translateX(4px);
 }
 
-/* ---------- Destinations ---------- */
+/* DESTINASI WISATA */
 .ui-high.b1-page .destination-section {
     background: var(--b1-surface-soft);
 }
@@ -684,7 +676,7 @@
     background: var(--b1-primary-light);
 }
 
-/* ---------- Culture ---------- */
+/* BUDAYA */
 .ui-high.b1-page .culture-section {
     background: #fff;
 }
@@ -786,7 +778,7 @@
     line-height: 1.35;
 }
 
-/* ---------- Weaving ---------- */
+/* TENUN */
 .ui-high.b1-page .weaving-section {
     background: var(--b1-primary-dark);
 }
@@ -928,7 +920,7 @@
     border-color: #f0d49e;
 }
 
-/* ---------- Tenun Order ---------- */
+/* PEMESANAN TENUN */
 .ui-high.b1-page .weaving-order {
     margin-top: 55px;
     padding: 30px;
@@ -963,7 +955,7 @@
     background: rgba(0, 0, 0, 0.12);
 }
 
-/* ---------- River Live Monitor ---------- */
+/* PEMANTAUAN SUNGAI */
 .ui-high.b1-page .river-live-card {
     margin-top: 35px;
     padding: 30px;
@@ -1085,7 +1077,6 @@
     }
 }
 
-/* ---------- Tenun Order ---------- */
 .ui-high.b1-page .weaving-order {
     margin-top: 55px;
     padding: 30px;
@@ -1120,7 +1111,6 @@
     background: rgba(0, 0, 0, 0.12);
 }
 
-/* ---------- River Live Monitor ---------- */
 .ui-high.b1-page .river-live-card {
     margin-top: 35px;
     padding: 30px;
@@ -1242,7 +1232,7 @@
     }
 }
 
-/* ---------- Activities ---------- */
+/* AKTIVITAS WISATA */
 .ui-high.b1-page .activity-section {
     background: var(--b1-surface-soft);
 }
@@ -1331,7 +1321,7 @@
     background: #e8c27f;
 }
 
-/* ---------- Location ---------- */
+/* LOKASI */
 .ui-high.b1-page .location-section {
     background: #fff;
 }
@@ -1500,7 +1490,7 @@
     letter-spacing: 0.11em;
 }
 
-/* ---------- CTA ---------- */
+/* AJAKAN */
 .ui-high.b1-page .cta-section {
     position: relative;
     overflow: hidden;
@@ -1557,7 +1547,7 @@
     margin-top: 28px;
 }
 
-/* ---------- Footer ---------- */
+/* FOOTER */
 .ui-high.b1-page .footer {
     padding: 62px 0 0;
     color: #fff;
@@ -1621,7 +1611,7 @@
     font-size: 0.68rem;
 }
 
-/* ---------- Responsive: Tablet ---------- */
+/* TAMPILAN RESPONSIF TABLET */
 @media (max-width: 991.98px) {
     .ui-high.b1-page .section-padding {
         padding-block: 78px;
@@ -1728,7 +1718,7 @@
     }
 }
 
-/* ---------- Responsive: Mobile ---------- */
+/* TAMPILAN RESPONSIF MOBILE */
 @media (max-width: 767.98px) {
     .ui-high.b1-page .container {
         width: min(100% - 34px, 560px);
@@ -2029,7 +2019,7 @@
     }
 }
 
-/* ---------- Small Mobile ---------- */
+/* TAMPILAN RESPONSIF PONSEL KECIL */
 @media (max-width: 380px) {
     .ui-high.b1-page .container {
         width: calc(100% - 26px);
@@ -2068,7 +2058,7 @@
     }
 }
 
-/* ---------- Accessibility ---------- */
+/* AKSESIBILITAS */
 @media (prefers-reduced-motion: reduce) {
     .ui-high.b1-page *,
     .ui-high.b1-page *::before,
@@ -2080,10 +2070,7 @@
     }
 }
 
-/* =========================================================
-   A1 VISUAL POLISH — SPACING, HIERARCHY & RESPONSIVENESS
-   Appended overrides; existing features and theme retained.
-========================================================= */
+/* PENYESUAIAN TAMPILAN */
 
 .ui-high.b1-page {
     --b1-primary: #245b45;
@@ -2775,11 +2762,7 @@
     }
 }
 
-/* ==========================================================
-   LOCATION & CONTACT — B1
-   Layout mengikuti visual A1, dengan warna B1.
-   Bagian ini menyesuaikan markup location-contact pada B1.
-========================================================== */
+/* LOKASI DAN KONTAK */
 
 .ui-high.b1-page .location-section {
     padding-block: 104px;
@@ -2821,7 +2804,6 @@
     line-height: 1.85;
 }
 
-/* Contact heading and cards */
 .ui-high.b1-page .location-contact {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2894,12 +2876,10 @@
     overflow-wrap: anywhere;
 }
 
-/* Three contact cards: address spans full row */
 .ui-high.b1-page .location-contact .contact-item:last-child {
     grid-column: 1 / -1;
 }
 
-/* CONTACT SECTION - 2 COLUMNS */
 .ui-high.b1-page .location-contact {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2907,13 +2887,11 @@
     width: 100%;
 }
 
-/* Judul Hubungi Kami tetap satu baris penuh */
 .ui-high.b1-page .location-contact h3 {
     grid-column: 1 / -1;
     margin-bottom: 4px;
 }
 
-/* Kedua box memiliki ukuran sama */
 .ui-high.b1-page .location-contact .contact-item {
     grid-column: auto !important;
     width: 100%;
@@ -2921,14 +2899,12 @@
     box-sizing: border-box;
 }
 
-/* Responsive Mobile */
 @media (max-width: 767px) {
     .ui-high.b1-page .location-contact {
         grid-template-columns: 1fr;
     }
 }
 
-/* ---------- Responsive Location ---------- */
 @media (max-width: 767.98px) {
     .ui-high.b1-page .location-section {
         padding-block: 76px;
